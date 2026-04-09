@@ -26,10 +26,10 @@ namespace Labb1_LinQ
             Console.WriteLine("7. Stäng av programmet");
 
             var choice = HandleChoice(1,7);
-            isRunning = userMenu(choice);
+            isRunning = UserMenu(choice);
             }
         }
-        public static bool userMenu(int choice)
+        public static bool UserMenu(int choice)
         {
             switch (choice)
             {
